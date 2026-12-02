@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="sealTitle sealDesc">
+  <title id="sealTitle">Church of Divine Electricity seal</title>
+  <desc id="sealDesc">A circular seal with a tree and a lightning trunk, lettered for Colorado. No founding year.</desc>
+  <circle cx="160" cy="160" r="150" fill="#f3eadc" stroke="#4a2e1f" stroke-width="3"/>
+  <circle cx="160" cy="160" r="132" fill="none" stroke="#c4892e" stroke-width="1.5"/>
+  <defs>
+    <path id="topArc" d="M48 160a112 112 0 0 1 224 0"/>
+    <path id="botArc" d="M58 168a102 102 0 0 0 204 0"/>
+  </defs>
+  <text fill="#4a2e1f" font-family="Palatino, Georgia, serif" font-size="15" letter-spacing="2.5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">CHURCH OF DIVINE ELECTRICITY</textPath>
+  </text>
+  <text fill="#3d5c45" font-family="Palatino, Georgia, serif" font-size="13" letter-spacing="4">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">COLORADO</textPath>
+  </text>
+  <g transform="translate(78 48) scale(0.68)">
+    <path d="M120 250 L108 196 L132 150 L118 108" fill="none" stroke="#4a2e1f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M120 250 L108 196 L132 150 L118 108" fill="none" stroke="#e4b15c" stroke-width="2" stroke-linecap="round"/>
+    <path d="M118 108c-36 8-62 36-70 70 22-18 48-22 70-14 20 8 46 6 72-12-10-32-36-54-72-44z" fill="#3d5c45"/>
+    <g fill="#fbf6ee" stroke="#4a2e1f">
+      <circle cx="120" cy="78" r="7"/>
+      <circle cx="90" cy="120" r="6"/>
+      <circle cx="152" cy="120" r="6"/>
+      <circle cx="120" cy="168" r="7"/>
+      <circle cx="120" cy="214" r="6"/>
+    </g>
+  </g>
+</svg>

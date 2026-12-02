@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="wordTitle">
+  <title id="wordTitle">CODE wordmark</title>
+  <rect width="640" height="180" fill="#f3eadc"/>
+  <text x="36" y="108" fill="#2a2118" font-family="Palatino, Georgia, serif" font-size="92">C</text>
+  <circle cx="214" cy="78" r="36" fill="none" stroke="#2a2118" stroke-width="6"/>
+  <path d="M214 104 L206 78 L220 58" fill="none" stroke="#c4892e" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="214" cy="52" r="4" fill="#3d5c45"/>
+  <text x="258" y="108" fill="#2a2118" font-family="Palatino, Georgia, serif" font-size="92">DE</text>
+  <text x="40" y="148" fill="#5c4a3a" font-family="Georgia, serif" font-size="20" letter-spacing="3">CHURCH OF DIVINE ELECTRICITY</text>
+</svg>

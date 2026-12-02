@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" role="img" aria-labelledby="title desc">
+  <title id="title">Living circuit</title>
+  <desc id="desc">A tree whose trunk is a stroke of lightning and whose canopy holds ten circles.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 286c28 10 48 8 80-6 32 14 58 16 84 4" stroke="#6d8b62" stroke-width="3"/>
+    <path d="M78 250c-18 16-30 28-36 40M120 262c-4 18-2 28 6 42M164 250c16 18 26 30 28 44" stroke="#4a2e1f" stroke-width="2"/>
+    <path d="M120 250 L108 196 L132 150 L118 108" stroke="#4a2e1f" stroke-width="8"/>
+    <path d="M120 250 L108 196 L132 150 L118 108" stroke="#e4b15c" stroke-width="2.2"/>
+    <path d="M118 108c-36 8-62 36-70 70 22-18 48-22 70-14 20 8 46 6 72-12-10-32-36-54-72-44z" fill="#3d5c45" stroke="none" opacity="0.9"/>
+    <g stroke="#e4b15c" stroke-width="1.2">
+      <path d="M120 78 V108 M120 78 L86 112 M120 78 L154 112 M86 112 L78 156 M154 112 L164 156 M78 156 L120 196 M164 156 L120 196 M78 156 L86 230 M164 156 L156 230 M86 230 L120 252 M156 230 L120 252 M120 196 V252"/>
+    </g>
+    <g fill="#fbf6ee" stroke="#4a2e1f" stroke-width="1.4">
+      <circle cx="120" cy="70" r="8"/>
+      <circle cx="86" cy="112" r="7"/>
+      <circle cx="154" cy="112" r="7"/>
+      <circle cx="78" cy="156" r="7"/>
+      <circle cx="164" cy="156" r="7"/>
+      <circle cx="120" cy="196" r="8"/>
+      <circle cx="86" cy="230" r="7"/>
+      <circle cx="156" cy="230" r="7"/>
+      <circle cx="120" cy="252" r="7"/>
+      <circle cx="120" cy="286" r="8"/>
+    </g>
+  </g>
+</svg>
