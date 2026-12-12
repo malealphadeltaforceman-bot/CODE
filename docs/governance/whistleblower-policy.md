@@ -1,6 +1,6 @@
 # Whistleblower Policy
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. This policy encourages reports. It does not create a contract of employment. The Church expects to begin with volunteers, not a staff.
 
 ## 1. Purpose

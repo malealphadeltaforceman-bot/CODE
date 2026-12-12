@@ -1,6 +1,6 @@
 # Read this first
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not a filed document. Do not sign, file, or rely on these papers until a Colorado attorney who works with nonprofit corporations and churches has reviewed them. Text in [brackets] is a fact the founders still have to supply. This draft does not invent a street address, a phone number, or a service time.
 
 The Church of Divine Electricity (CODE) is being drafted as a Colorado nonprofit corporation that would operate as a church and seek recognition under section 501(c)(3) of the Internal Revenue Code. Dylan lives in Colorado. The church’s place, as far as these papers will say, is Colorado. No city has been chosen in this draft.

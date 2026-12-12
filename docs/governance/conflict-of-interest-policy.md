@@ -1,6 +1,6 @@
 # Conflict of Interest Policy
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. This draft follows the structure of the IRS sample conflict-of-interest policy used with Form 1023, and it is written to sit beside C.R.S. 7-128-501. A Colorado attorney should compare it to the current IRS sample and the current statute before the board adopts it. IRS publications are written for examiners and applicants; they are not a retainer.
 
 ## 1. Why this policy exists

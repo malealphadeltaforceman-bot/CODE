@@ -2,7 +2,7 @@
 
 ## Church of Divine Electricity
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not a filed document. A Colorado attorney should review this before anyone files. Brackets are blanks. Do not file with brackets still in the text.
 >
 > File online with the Colorado Secretary of State. On the fee schedule consulted in December 2026, articles of incorporation for a nonprofit corporation are **$50 online**, and the paper fee is listed as not available. Confirm the day you file: [Business organizations fee schedule](https://www.coloradosos.gov/pubs/info_center/fees/business.html). Form help: [Articles of Incorporation for a Nonprofit Corporation](https://www.coloradosos.gov/pubs/business/helpFiles/ARTINC_NPC_HELP.html).
@@ -92,7 +92,7 @@ The manner of electing or appointing directors is stated in the bylaws.
 
 Optional, if the attorney wants the initial directors named in the articles (C.R.S. 7-122-102(2)(a) permits it and does not require it):
 
-1. David “Dave” Michael Patchanian Jr. — **[street address]**
+1. David Patchanian — **[street address]**
 2. **[Dylan K’s full legal name, not the initial]** — **[street address]**
 3. **[full legal name of the third director]** — **[street address]**
 

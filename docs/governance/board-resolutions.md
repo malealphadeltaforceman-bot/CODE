@@ -36,7 +36,7 @@
 
 ## Resolution declining personal benefit
 
-**Resolved,** that the board records the intention of the founders, David “Dave” Michael Patchanian Jr. and [Dylan K’s full legal name], to take no compensation for founding the corporation and no distribution of its assets.
+**Resolved,** that the board records the intention of the founders, David Patchanian and [Dylan K’s full legal name], to take no compensation for founding the corporation and no distribution of its assets.
 
 **Resolved,** that nothing in this resolution authorizes a loan to a director or officer, which C.R.S. 7-128-501(2) forbids, or a payment that would be private inurement.
 

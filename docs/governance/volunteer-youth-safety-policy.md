@@ -1,6 +1,6 @@
 # Volunteer and Youth Safety Policy
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. Written especially for Skate Sanctuary and for any gathering where a minor may be present. A Colorado attorney, and the Church’s insurer once it has one, should review it before the first gathering. Brackets are operational blanks. This draft does not invent a practice location.
 
 ## 1. Purpose

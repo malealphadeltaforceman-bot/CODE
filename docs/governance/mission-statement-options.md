@@ -1,6 +1,6 @@
 # Mission statement options
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Pick one, splice two, or write a better sentence. Do not print all of them on the door. The legal purpose in the articles is option D, whether or not the public sentence is option A.
 
 ## Option A — the sentence on the wall

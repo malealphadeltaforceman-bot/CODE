@@ -1,6 +1,6 @@
 # Launch checklist
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. A sequence for a Colorado nonprofit corporation that intends to operate as a church. Fees below were read from agency pages in December 2026. Confirm each one the week you pay it. Do not invent an address to get through a form.
 
 The church’s place in this draft is Colorado. No city, no street, and no worship hour has been chosen. Dylan lives in Colorado. That is a reason the corporation is a Colorado corporation. It is not a registered-agent appointment and it is not a street address.

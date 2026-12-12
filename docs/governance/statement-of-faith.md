@@ -1,6 +1,6 @@
 # Statement of Faith
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not adopted. Not a test of membership, because this draft corporation has no statutory members. The board may adopt it, amend it, or set it aside. Quotation marks are the founders’ language. The numbered statement is a drafting of that language into something a church can say aloud.
 
 ## The short creed

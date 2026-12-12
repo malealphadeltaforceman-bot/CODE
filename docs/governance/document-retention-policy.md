@@ -1,6 +1,6 @@
 # Document Retention Policy
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. Periods below are a conservative starting point for a small Colorado church. An attorney and, once the Church has one, an insurer should adjust them. Do not destroy a record that relates to a claim, an audit, a report of harm, or a government inquiry. Suspension of this schedule is automatic the day the board learns of such a matter.
 
 ## 1. Who keeps the records

@@ -14,7 +14,7 @@
 
 **Directors present:**
 
-1. David “Dave” Michael Patchanian Jr.
+1. David Patchanian
 2. [Dylan K’s full legal name]
 3. [full legal name of the third director]
 
@@ -90,7 +90,7 @@ The board noted that filing articles does not produce an IRS determination lette
 
 ### 12. Founders’ intention
 
-The directors present recorded the founders’ intention: David “Dave” Michael Patchanian Jr. and Dylan K seek no personal profit from the corporation. Funds are for the religious purposes the board adopts, including future developments the Church decides, and not for the founders’ private use. This paragraph does not prohibit later reasonable compensation if the conflict-of-interest policy is followed. No compensation is approved at this meeting.
+The directors present recorded the founders’ intention: David Patchanian and Dylan K seek no personal profit from the corporation. Funds are for the religious purposes the board adopts, including future developments the Church decides, and not for the founders’ private use. This paragraph does not prohibit later reasonable compensation if the conflict-of-interest policy is followed. No compensation is approved at this meeting.
 
 ### 13. Next meeting
 

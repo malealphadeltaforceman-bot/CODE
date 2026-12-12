@@ -1,6 +1,6 @@
 # Gift Acceptance Policy
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. Do not solicit under this draft. Confirm Colorado charitable-solicitation rules and current IRS acknowledgment thresholds with counsel before the first real ask. See the [launch checklist](../launch/launch-checklist.md).
 
 ## 1. Purpose

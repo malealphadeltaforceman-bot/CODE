@@ -1,6 +1,6 @@
 # Church of Divine Electricity
 
-Drafts for a Colorado church: a static website, governance papers, a launch checklist, and a small set of marks. Nothing here is filed, adopted, or tax-exempt. The founders reviewing it are David “Dave” Michael Patchanian Jr. and Dylan K.
+Drafts for a Colorado church: a static website, governance papers, a launch checklist, and a small set of marks. Nothing here is filed, adopted, or tax-exempt. The founders reviewing it are David Patchanian and Dylan K.
 
 Dylan lives in Colorado. The church’s place, as far as this repository will say, is Colorado. No city, street, phone number, or worship time is invented. Brackets in the documents are blanks on purpose.
 

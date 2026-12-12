@@ -1,6 +1,6 @@
 # Capital campaign and building fund
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not an approved campaign. No dollar goal is set here, because a made-up number would be a kind of fiction. The board sets the goal after an attorney, a realistic look at land in whatever Colorado county it chooses, and the solicitation check in the launch checklist.
 
 ## The hope

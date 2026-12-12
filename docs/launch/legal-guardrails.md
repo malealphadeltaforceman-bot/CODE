@@ -1,6 +1,6 @@
 # Legal guardrails
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. A map of boundaries for a Colorado church that wants to be a real church and a real 501(c)(3). It is not a guide to practicing any of the things it forbids. Confirm every citation with a Colorado attorney before you rely on it. Sources were read in December 2026.
 
 The Church’s own rule, drafted in the bylaws, is stricter than the most permissive reading of Colorado law. The sections below say what the law is doing, and then what this Church will not do.

@@ -1,6 +1,6 @@
 # Bylaws of the Church of Divine Electricity
 
-> **DRAFT — for review by David “Dave” Michael Patchanian Jr. and Dylan K.**
+> **DRAFT — for review by David Patchanian and Dylan K.**
 > Not legal advice. Not adopted. A Colorado attorney should mark these up before the board votes. Brackets are blanks. Statutory citations are to the Colorado Revised Nonprofit Corporation Act, C.R.S. Title 7, Articles 121–137, as consulted in December 2026. Confirm the current section before you rely on a citation.
 
 ## Article I. Name and office
@@ -14,7 +14,7 @@
 
 1. The Church is organized and operated exclusively for the religious, charitable, and educational purposes stated in its articles of incorporation, within the meaning of section 501(c)(3) of the Internal Revenue Code.
 2. The Church understands itself as a church. Its draft faith is the statement of faith the board adopts. Until that adoption, no one may present a personal essay as the Church’s doctrine.
-3. The Church seeks no private owners. David “Dave” Michael Patchanian Jr. and Dylan K are founders, not proprietors. A founder has no interest in the Church’s assets that survives resignation.
+3. The Church seeks no private owners. David Patchanian and Dylan K are founders, not proprietors. A founder has no interest in the Church’s assets that survives resignation.
 
 ## Article III. No voting members
 
@@ -120,6 +120,6 @@ These bylaws were adopted by the board on **[date]** at **[place, or “by a met
 
 | Director | Signature |
 | --- | --- |
-| David “Dave” Michael Patchanian Jr. | |
+| David Patchanian | |
 | **[Dylan K’s full legal name]** | |
 | **[Third director]** | |
