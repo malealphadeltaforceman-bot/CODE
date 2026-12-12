@@ -1,19 +1,23 @@
-/* Church of Divine Electricity — draft palette
-   Warm paper, bark, sap, clay, and a honey-colored spark.
-   Lightning is amber, never neon blue. */
+/* Church of Divine Electricity — draft palette v2
+   Folk-psychedelic, handmade, pro-nature. Acid green is the electricity accent; use sparingly. */
 
 :root {
-  --code-paper: #f3eadc;
-  --code-paper-deep: #e6d5be;
-  --code-card: #fbf6ee;
-  --code-ink: #2a2118;
-  --code-ink-soft: #5c4a3a;
-  --code-bark: #4a2e1f;
-  --code-clay: #8e3f28;
-  --code-amber: #a56b22;
-  --code-gold: #e4b15c;
-  --code-gold-deep: #c4892e;
-  --code-moss: #24382c;
-  --code-moss-mid: #3d5c45;
-  --code-sap: #6d8b62;
+  --code-paper: #F1E6D0;
+  --code-cream: #E1CAA5;
+  --code-cream-2: #DBC5AA;
+  --code-brown: #321C1D;
+  --code-brown-2: #3F2F23;
+  --code-black: #010108;
+  --code-teal: #104A4E;
+  --code-blue: #1E528E;
+  --code-sky: #468BB6;
+  --code-gold: #F4BA1B;
+  --code-mustard: #E5A33A;
+  --code-orange: #DD7B3F;
+  --code-red: #A6352F;
+  --code-burgundy: #823B40;
+  --code-wine: #5B2B37;
+  --code-mauve: #CB7F70;
+  --code-umber: #936C5B;
+  --code-acid: #99D183;
 }

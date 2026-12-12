@@ -2,46 +2,43 @@
 
 DRAFT for Dave Patchanian and Dylan K. Marks, colors, and type for the Church of Divine Electricity. Nothing here is a registered trademark. The name still has to be checked for availability on the Colorado Secretary of State records before anyone files.
 
-The feeling to protect: wood, trees, paper, and a warm spark. Handmade. Not a technology company. Lightning in this palette is honey and amber. It is not electric blue, not a circuit-board green, and not a neon bolt.
+The feeling to protect: handmade folk craft, psychedelic and spiritual, pro-nature. Concentric rings, painted dashes, triangle borders, fungi, mycelium, suns and ferns, in the spirit of Dylan's own art. Every mark here is hand-coded vector drawing (Python writing SVG paths with a pen-like wobble). No AI-generated images, ever.
 
 ## Marks
 
 | File | Use |
 | --- | --- |
-| `logo-living-circuit.svg` | Primary mark. A tree whose trunk is also a single stroke of lightning, with ten spheres in the canopy. |
-| `logo-seal.svg` | A round seal for a letterhead or a wax-stamp feeling. No founding year, because none has been claimed. |
-| `logo-wordmark.svg` | The name, with a small branch inside the O. |
+| `code-mark.svg` | Primary mark (v2). A mushroom with a lightning bolt, inside painted concentric rings and a border of triangles. |
+| `code-mark-mono.svg` | Single-color line version for merch, stamps, and dark backgrounds (cream on black or olive). |
+| `art/gen_art.py` | The generator for the whole art set (portal, Tree of Life window, mycelium, vortex, fungi, faces, dividers, icons). Re-run it to rebuild the SVGs. |
+| `logo-living-circuit.svg`, `logo-seal.svg`, `logo-wordmark.svg` | v1 marks, kept for reference. |
 
-Leave clear space around the mark about the width of the trunk. Do not recolor the spark blue. Do not add a city, a street, or a year until the board has them.
-
-The public site in `/site` draws a cousin of the living-circuit mark in the page header so the site does not depend on this folder when it is published.
+Leave clear space around the mark about the width of the outer triangle border. Do not add a city, a street, or a year until the board has them.
 
 ## Color
 
-Tokens live in `palette.css`. Ink on paper is the reading combination. Gold is for rules, nodes, and the lamp, not for paragraphs of text. Clay (`#8e3f28`) on paper is the button color; the light gold (`#e4b15c`) fails contrast if it is used as text.
+Tokens live in `palette.css`. Dark brown ink on paper is the reading combination. Gold, orange, red, and teal are for shapes, rings, dashes, and buttons. Acid green is the electricity accent: use it sparingly, for glow and lightning only.
 
 | Token | Hex | Role |
 | --- | --- | --- |
-| Paper | `#f3eadc` | Page |
-| Card | `#fbf6ee` | Raised paper |
-| Ink | `#2a2118` | Text |
-| Ink soft | `#5c4a3a` | Secondary text |
-| Bark | `#4a2e1f` | Header, strong lines |
-| Clay | `#8e3f28` | Actions |
-| Gold | `#e4b15c` | Spark, lamp, rules |
-| Gold deep | `#c4892e` | Rules that must stay visible |
-| Moss | `#24382c` | Links, the pledge band |
-| Moss mid | `#3d5c45` | Kickers |
-| Sap | `#6d8b62` | Paths between spheres |
+| Paper | `#F1E6D0` | Page |
+| Cream | `#E1CAA5` | Line art on dark, cards |
+| Brown | `#321C1D` | Text, footer |
+| Near-black | `#010108` | Header, outlines |
+| Deep teal | `#104A4E` | Headings, bands |
+| Blue / sky | `#1E528E` / `#468BB6` | Rings, night |
+| Gold | `#F4BA1B` | Buttons, sun, rings |
+| Mustard | `#E5A33A` | Rings |
+| Orange | `#DD7B3F` | Accents |
+| Red | `#A6352F` | Kickers, mushroom caps |
+| Burgundy | `#823B40` / `#5B2B37` | Subheads, depth |
+| Mauve | `#CB7F70` | Faces, soft fields |
+| Acid green | `#99D183` | Electricity accent only |
 
 ## Type
 
-The site loads two open-license faces from Google Fonts, with a system fallback if the request fails:
+- **Bebas Neue** (site) / **Oswald** (deck): tall condensed all-caps headings.
+- **Work Sans** (site) / **Arial** (deck): body text.
+- **Caveat**: small hand-lettered notes and kickers.
 
-- **Fraunces** for headings. It is a soft old-style serif with a little irregularity, closer to a cut of type than to a user-interface font.
-- **Newsreader** for body text. It is a text serif meant for long reading.
-- **Avenir Next, Segoe UI, Gill Sans** (already on many computers) for small labels, so the navigation stays crisp.
-
-If the board later wants the site to make no request to Google, both families can be self-hosted under the SIL Open Font License. Until then, the privacy page says the font request happens.
-
-Worship, music, and handmade art are a different question from the type on a notice board. See the Handmade Pledge on the site. These fonts are for the draft website, not a substitute for a human voice in the rite.
+The site loads these from Google Fonts, with system fallbacks. The board can later self-host them under the SIL Open Font License.
